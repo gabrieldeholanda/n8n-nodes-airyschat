@@ -1,0 +1,59 @@
+{
+  "name": "n8n-nodes-airyschat",
+  "version": "0.7.6",
+  "description": "n8n community node for AirysChat",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8ncommunity-node",
+    "airyschat",
+    "whatsapp",
+    "chatwoot"
+  ],
+  "license": "MIT",
+  "homepage": "https://airyschat.com",
+  "author": {
+    "name": "AirysChat",
+    "email": "hello@airyschat.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gabrieldeholanda/n8n-nodes-airyschat.git"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "test": "n8n-node lint"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/AirysChatApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/AirysChat/AirysChat.node.js",
+      "dist/nodes/AirysChatTrigger/AirysChatTrigger.node.js"
+    ]
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "@typescript-eslint/parser": "^5.54.0",
+    "eslint": "^9.0.0",
+    "@n8n/node-cli": "^0.23.0",
+    "eslint-plugin-n8n-nodes-base": "^1.11.0",
+    "gulp": "^4.0.2",
+    "n8n-core": "*",
+    "n8n-workflow": "*",
+    "prettier": "^2.8.4",
+    "typescript": "^5.0.0"
+  }
+}
