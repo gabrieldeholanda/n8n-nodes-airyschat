@@ -1,6 +1,7 @@
 import {
   IAuthenticateGeneric,
   ICredentialType,
+  ICredentialTestRequest,
   INodeProperties,
   Icon,
 } from 'n8n-workflow';
@@ -49,9 +50,11 @@ export class AirysChatApi implements ICredentialType {
     },
   };
 
-  test = {
+  test: ICredentialTestRequest = {
     request: {
-      baseURL: '={{$credentials.baseUrl}}/api/v1/profile',
+      baseURL: '={{$credentials.baseUrl}}',
+      url: '/api/v1/profile',
+      method: 'GET',
     },
   };
 }
